@@ -5,6 +5,8 @@ require_relative "lib/github/renaming/version"
 Gem::Specification.new do |spec|
   spec.name          = "github-renaming"
   spec.version       = Github::VERSION
+  spec.authors       = ["qiuzhifei"]
+  spec.email         = ["qiuzhifei521@gmail.com"]
 
   spec.summary       = "Renaming the default branch on Github"
   spec.description   = "Renaming the default branch on Github"
